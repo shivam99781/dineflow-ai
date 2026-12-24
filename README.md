@@ -21,6 +21,4 @@ DineFlow AI allows customers to scan a QR code placed on their restaurant table,
 - frontend/ - Frontend application
 - backend/ - Backend application
 
-## Setup
-
-Coming soon.
+## Setup — coming soon
